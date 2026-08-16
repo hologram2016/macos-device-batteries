@@ -314,7 +314,7 @@ func printOnce() {
 
 private let updateRepo = "hologram2016/macos-device-batteries"
 private let updateAsset = "DeviceBatteries.zip"
-private let updateCheckInterval: TimeInterval = 6 * 60 * 60
+private let updateCheckInterval: TimeInterval = 15 * 60
 
 struct PendingUpdate {
     let version: String
