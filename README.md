@@ -35,7 +35,7 @@ less /tmp/install-device-batteries.sh
 bash /tmp/install-device-batteries.sh
 ```
 
-Starts at every login after boot. Connect the AirPods or pad — the dash should become a percentage within about 15 seconds.
+Starts at every login after boot. Connect the AirPods or pad — the dash should become a percentage within about 15 seconds. When a newer release exists, the menu shows **Update to …** — click to download and restart.
 
 ```bash
 device-batteries            # status
